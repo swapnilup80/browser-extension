@@ -1,6 +1,7 @@
 I built **Hover Dictionary**, a Manifest V3 extension for Chrome, Edge, Brave and other Chromium browsers. 
 When you rest the pointer on a word for about half a second, a small card shows the word, how it's pronounced, and up to three parts of speech, 
 each with one or two definitions and examples.
+This is useful for easy learning on any webpage. Upgrades can be supported for different languages. 
 
 **To install it:**
 Download the files to a folder, say "hover-dictionary" 
