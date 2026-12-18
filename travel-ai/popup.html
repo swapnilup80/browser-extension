@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  :root { --bg:#f4f7f6; --ink:#12302f; --muted:#52706d; --rule:#cfdcd9; --accent:#0e7c6b; --on-accent:#fff; --danger:#b3261e; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#16201f; --ink:#e4efec; --muted:#97b3af; --rule:#2c3f3d; --accent:#4cc2a8; --on-accent:#0b1a18; --danger:#f2867e; }
+  }
+  * { box-sizing: border-box; }
+  body { width: 400px; margin: 0; background: var(--bg); color: var(--ink); font: 13px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif; }
+  header { padding: 12px 14px 10px; border-bottom: 1px solid var(--rule); }
+  h1 { font-size: 16px; margin: 0 0 8px; display:flex; justify-content:space-between; align-items:baseline; }
+  h1 span { font-size: 12px; font-weight: 400; color: var(--muted); }
+  label.l { display:block; color: var(--muted); font-size: 12px; margin: 8px 0 3px; }
+  input[type=text], input[type=password] { width:100%; padding:6px 8px; font:inherit; color:inherit; background:transparent; border:1px solid var(--rule); border-radius:4px; }
+  input:focus { outline: 2px solid var(--accent); outline-offset: 0; }
+  .inline { display:flex; gap:6px; }
+  .inline input { flex:1; }
+  .check { display:flex; gap:8px; align-items:flex-start; margin-top:10px; cursor:pointer; }
+  .check small { color: var(--muted); display:block; }
+  #keyDone { display:flex; justify-content:space-between; align-items:center; }
+  #list { max-height: 330px; overflow-y: auto; }
+  .item { padding: 10px 14px; border-bottom: 1px solid var(--rule); }
+  .top { display:flex; justify-content:space-between; gap:8px; align-items:baseline; }
+  .name { font-weight: 600; word-break: break-word; }
+  .kind { color: var(--accent); font-size: 12px; white-space: nowrap; }
+  .addr, .sum { color: var(--muted); font-size: 12px; margin: 2px 0; }
+  .coords { font-variant-numeric: tabular-nums; font-size: 12px; }
+  .acts { display:flex; gap:12px; margin-top:4px; }
+  a, .link { color: var(--accent); background:none; border:0; padding:0; font:inherit; font-size:12px; cursor:pointer; text-decoration: underline; }
+  .link.danger { color: var(--danger); margin-left: auto; }
+  .empty { padding: 22px 14px; color: var(--muted); }
+  footer { display:flex; flex-wrap:wrap; gap:8px; padding: 10px 14px; }
+  .btn { font:inherit; padding:5px 10px; border-radius:4px; border:1px solid var(--rule); background:transparent; color:inherit; cursor:pointer; }
+  .btn.primary { background: var(--accent); color: var(--on-accent); border-color: var(--accent); }
+  .btn:disabled { opacity:.45; cursor: default; }
+  .btn.danger { margin-left:auto; color: var(--danger); }
+  .link:focus-visible, .btn:focus-visible, a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .hint { color: var(--muted); font-size: 12px; margin: 4px 0 0; }
+</style>
+</head>
+<body>
+  <header>
+    <h1>Trip bucket AI <span id="count"></span></h1>
+
+    <div id="keyForm">
+      <label class="l" for="key">Gemini API key</label>
+      <div class="inline">
+        <input type="password" id="key" placeholder="Paste your key" autocomplete="off">
+        <button class="btn primary" id="saveKey">Save</button>
+      </div>
+      <p class="hint">Free key from <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener noreferrer">Google AI Studio</a>. Stored only in this browser.</p>
+    </div>
+    <div id="keyDone" hidden>
+      <span>API key saved <span id="keyTail" class="hint"></span></span>
+      <button class="link" id="changeKey">Change</button>
+    </div>
+
+    <label class="l" for="area">Trip area (helps pick the right place)</label>
+    <input type="text" id="area" placeholder="e.g. Goa, India">
+
+    <label class="check">
+      <input type="checkbox" id="grounding">
+      <span>Check with Google Search<small>More accurate addresses and coordinates; a bit slower.</small></span>
+    </label>
+  </header>
+  <div id="list"></div>
+  <footer>
+    <button class="btn primary" id="csv">CSV</button>
+    <button class="btn" id="gpx">GPX</button>
+    <button class="btn" id="json">JSON</button>
+    <button class="btn danger" id="clear">Clear all</button>
+  </footer>
+  <script src="popup.js"></script>
+</body>
+</html>
