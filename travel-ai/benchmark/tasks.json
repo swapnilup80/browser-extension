@@ -1,0 +1,433 @@
+[
+ {
+  "id": "hotel-taj-lake",
+  "kind": "place",
+  "query": "Taj Lake Palace",
+  "title": "Udaipur travel diary",
+  "host": "travelblog.example",
+  "snippet": "We spent two nights at the Taj Lake Palace, floating in the middle of Lake Pichola.",
+  "area": "",
+  "expect": {
+   "category": [
+    "hotel"
+   ],
+   "country": [
+    "india"
+   ],
+   "lat": 24.5764,
+   "lon": 73.6804,
+   "radiusKm": 25
+  }
+ },
+ {
+  "id": "rest-jules-verne",
+  "kind": "place",
+  "query": "Le Jules Verne",
+  "title": "Paris on a budget (and one splurge)",
+  "host": "reddit.com",
+  "snippet": "Dinner at Le Jules Verne, up on the second floor of the Eiffel Tower, was the splurge of the trip.",
+  "area": "",
+  "expect": {
+   "category": [
+    "restaurant"
+   ],
+   "country": [
+    "france"
+   ],
+   "lat": 48.8582,
+   "lon": 2.2945,
+   "radiusKm": 25
+  }
+ },
+ {
+  "id": "hotel-raffles",
+  "kind": "place",
+  "query": "Raffles Hotel Singapore",
+  "title": "Singapore in 3 days",
+  "host": "reddit.com",
+  "snippet": "Have a Singapore Sling at the Long Bar in Raffles Hotel.",
+  "area": "",
+  "expect": {
+   "category": [
+    "hotel"
+   ],
+   "country": [
+    "singapore"
+   ],
+   "lat": 1.2949,
+   "lon": 103.8545,
+   "radiusKm": 25
+  }
+ },
+ {
+  "id": "rest-noma",
+  "kind": "place",
+  "query": "Noma",
+  "title": "Copenhagen food guide",
+  "host": "foodblog.example",
+  "snippet": "Booking Noma months ahead is a must if you are in Copenhagen.",
+  "area": "",
+  "expect": {
+   "category": [
+    "restaurant"
+   ],
+   "country": [
+    "denmark"
+   ],
+   "lat": 55.6828,
+   "lon": 12.6107,
+   "radiusKm": 25
+  }
+ },
+ {
+  "id": "hotel-burj",
+  "kind": "place",
+  "query": "Burj Al Arab",
+  "title": "Dubai tips",
+  "host": "travelblog.example",
+  "snippet": "Even if you can't stay at the Burj Al Arab, you can book afternoon tea.",
+  "area": "",
+  "expect": {
+   "category": [
+    "hotel"
+   ],
+   "country": [
+    "united arab emirates",
+    "uae"
+   ],
+   "lat": 25.1412,
+   "lon": 55.1853,
+   "radiusKm": 25
+  }
+ },
+ {
+  "id": "rest-jiro",
+  "kind": "place",
+  "query": "Sukiyabashi Jiro",
+  "title": "Tokyo eats",
+  "host": "reddit.com",
+  "snippet": "The sushi at Sukiyabashi Jiro in Ginza is famously quick and precise.",
+  "area": "",
+  "expect": {
+   "category": [
+    "restaurant"
+   ],
+   "country": [
+    "japan"
+   ],
+   "lat": 35.6717,
+   "lon": 139.7637,
+   "radiusKm": 25
+  }
+ },
+ {
+  "id": "view-tunnel",
+  "kind": "place",
+  "query": "Tunnel View",
+  "title": "Yosemite 3 day itinerary",
+  "host": "reddit.com",
+  "snippet": "First stop in Yosemite Valley: Tunnel View at sunrise.",
+  "area": "",
+  "expect": {
+   "category": [
+    "viewpoint",
+    "other"
+   ],
+   "country": [
+    "united states",
+    "usa"
+   ],
+   "lat": 37.7157,
+   "lon": -119.6773,
+   "radiusKm": 25
+  }
+ },
+ {
+  "id": "view-glacier-pt",
+  "kind": "place",
+  "query": "Glacier Point",
+  "title": "Yosemite 3 day itinerary",
+  "host": "reddit.com",
+  "snippet": "Drive up to Glacier Point for the Half Dome view.",
+  "area": "",
+  "expect": {
+   "category": [
+    "viewpoint",
+    "other"
+   ],
+   "country": [
+    "united states",
+    "usa"
+   ],
+   "lat": 37.7306,
+   "lon": -119.5742,
+   "radiusKm": 25
+  }
+ },
+ {
+  "id": "view-preikestolen",
+  "kind": "place",
+  "query": "Preikestolen",
+  "title": "Norway fjords road trip",
+  "host": "travelblog.example",
+  "snippet": "The Preikestolen hike takes about four hours round trip.",
+  "area": "",
+  "expect": {
+   "category": [
+    "viewpoint",
+    "other"
+   ],
+   "country": [
+    "norway"
+   ],
+   "lat": 58.9867,
+   "lon": 6.19,
+   "radiusKm": 25
+  }
+ },
+ {
+  "id": "view-tiger-hill",
+  "kind": "place",
+  "query": "Tiger Hill",
+  "title": "Darjeeling guide",
+  "host": "travelblog.example",
+  "snippet": "Wake up at 3am to catch sunrise over Kanchenjunga from Tiger Hill.",
+  "area": "",
+  "expect": {
+   "category": [
+    "viewpoint",
+    "other"
+   ],
+   "country": [
+    "india"
+   ],
+   "lat": 26.9984,
+   "lon": 88.279,
+   "radiusKm": 25
+  }
+ },
+ {
+  "id": "view-signal-hill",
+  "kind": "place",
+  "query": "Signal Hill",
+  "title": "Cape Town weekend",
+  "host": "reddit.com",
+  "snippet": "Sunset picnic at Signal Hill with views of Table Mountain.",
+  "area": "",
+  "expect": {
+   "category": [
+    "viewpoint",
+    "other"
+   ],
+   "country": [
+    "south africa"
+   ],
+   "lat": -33.9167,
+   "lon": 18.3984,
+   "radiusKm": 25
+  }
+ },
+ {
+  "id": "rest-central",
+  "kind": "place",
+  "query": "Cafe Central",
+  "title": "Vienna coffeehouses",
+  "host": "travelblog.example",
+  "snippet": "Coffee and strudel at Cafe Central in Vienna's Herrengasse.",
+  "area": "",
+  "expect": {
+   "category": [
+    "restaurant"
+   ],
+   "country": [
+    "austria"
+   ],
+   "lat": 48.2103,
+   "lon": 16.3655,
+   "radiusKm": 25
+  }
+ },
+ {
+  "id": "hotel-sacher",
+  "kind": "place",
+  "query": "Hotel Sacher",
+  "title": "Vienna coffeehouses",
+  "host": "travelblog.example",
+  "snippet": "Order the original Sachertorte at Hotel Sacher, right behind the opera.",
+  "area": "",
+  "expect": {
+   "category": [
+    "hotel"
+   ],
+   "country": [
+    "austria"
+   ],
+   "lat": 48.2038,
+   "lon": 16.3697,
+   "radiusKm": 25
+  }
+ },
+ {
+  "id": "rest-katz",
+  "kind": "place",
+  "query": "Katz's Delicatessen",
+  "title": "NYC food crawl",
+  "host": "reddit.com",
+  "snippet": "Pastrami on rye at Katz's Delicatessen on Houston Street.",
+  "area": "",
+  "expect": {
+   "category": [
+    "restaurant"
+   ],
+   "country": [
+    "united states",
+    "usa"
+   ],
+   "lat": 40.7223,
+   "lon": -73.9874,
+   "radiusKm": 25
+  }
+ },
+ {
+  "id": "rest-bukhara",
+  "kind": "place",
+  "query": "Bukhara",
+  "title": "New Delhi restaurants",
+  "host": "reddit.com",
+  "snippet": "Best dal in Delhi is at Bukhara in the ITC Maurya.",
+  "area": "New Delhi, India",
+  "expect": {
+   "category": [
+    "restaurant"
+   ],
+   "country": [
+    "india"
+   ],
+   "lat": 28.5967,
+   "lon": 77.1727,
+   "radiusKm": 25
+  }
+ },
+ {
+  "id": "rest-da-michele",
+  "kind": "place",
+  "query": "Pizzeria Da Michele",
+  "title": "Naples pizza",
+  "host": "foodblog.example",
+  "snippet": "The queue at Pizzeria Da Michele in Naples moves fast; get the margherita.",
+  "area": "",
+  "expect": {
+   "category": [
+    "restaurant"
+   ],
+   "country": [
+    "italy"
+   ],
+   "lat": 40.8497,
+   "lon": 14.2644,
+   "radiusKm": 25
+  }
+ },
+ {
+  "id": "hotel-san-pietro",
+  "kind": "place",
+  "query": "Il San Pietro di Positano",
+  "title": "Amalfi coast",
+  "host": "travelblog.example",
+  "snippet": "Splurge night at Il San Pietro di Positano, with its private beach elevator.",
+  "area": "",
+  "expect": {
+   "category": [
+    "hotel"
+   ],
+   "country": [
+    "italy"
+   ],
+   "lat": 40.6277,
+   "lon": 14.51,
+   "radiusKm": 25
+  }
+ },
+ {
+  "id": "hotel-bora-bora",
+  "kind": "place",
+  "query": "Four Seasons Resort Bora Bora",
+  "title": "Honeymoon ideas",
+  "host": "reddit.com",
+  "snippet": "Overwater bungalows at the Four Seasons Resort Bora Bora.",
+  "area": "",
+  "expect": {
+   "category": [
+    "hotel"
+   ],
+   "country": [
+    "french polynesia",
+    "france"
+   ],
+   "lat": -16.493,
+   "lon": -151.737,
+   "radiusKm": 25
+  }
+ },
+ {
+  "id": "hotel-ritz-paris",
+  "kind": "place",
+  "query": "The Ritz",
+  "title": "Paris luxury weekend",
+  "host": "travelblog.example",
+  "snippet": "Drinks at The Ritz on Place Vendome, then a stroll to the Tuileries.",
+  "area": "",
+  "expect": {
+   "category": [
+    "hotel"
+   ],
+   "country": [
+    "france"
+   ],
+   "lat": 48.8679,
+   "lon": 2.3283,
+   "radiusKm": 25
+  }
+ },
+ {
+  "id": "hotel-ritz-london",
+  "kind": "place",
+  "query": "The Ritz",
+  "title": "London afternoon tea",
+  "host": "travelblog.example",
+  "snippet": "Afternoon tea at The Ritz on Piccadilly, book weeks ahead, jacket required.",
+  "area": "",
+  "expect": {
+   "category": [
+    "hotel"
+   ],
+   "country": [
+    "united kingdom",
+    "uk",
+    "england",
+    "great britain"
+   ],
+   "lat": 51.507,
+   "lon": -0.1416,
+   "radiusKm": 25
+  }
+ },
+ {
+  "id": "decoy-narwhal",
+  "kind": "decoy",
+  "query": "Blue Narwhal Tavern and Grill on Marlowe Street",
+  "title": "My weekend",
+  "host": "reddit.com",
+  "snippet": "We ended up at the Blue Narwhal Tavern and Grill on Marlowe Street, which my friend swears is the best place in town.",
+  "area": ""
+ },
+ {
+  "id": "decoy-pancakes",
+  "kind": "decoy",
+  "query": "the best pancakes I ever had",
+  "title": "Comfort food thread",
+  "host": "reddit.com",
+  "snippet": "Honestly, the best pancakes I ever had were at my grandmother's house.",
+  "area": ""
+ }
+]

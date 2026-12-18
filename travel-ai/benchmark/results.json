@@ -1,0 +1,1458 @@
+{
+ "mock": false,
+ "when": "2026-12-18T06:00:10.128Z",
+ "baseUrl": "https://generativelanguage.googleapis.com/v1beta",
+ "runs": 1,
+ "prices": {
+  "gemini-3.5-flash-lite": {
+   "input": 0.3,
+   "output": 2.5
+  },
+  "gemini-3.6-flash": {
+   "input": 1.5,
+   "output": 7.5
+  }
+ },
+ "summary": [
+  {
+   "model": "gemini-3.5-flash-lite",
+   "n": 22,
+   "success": 19,
+   "validFirst": 20,
+   "validFinal": 20,
+   "retried": 0,
+   "realOk": 18,
+   "real": 20,
+   "decoyOk": 1,
+   "decoys": 2,
+   "coordsGiven": 19,
+   "coordsOk": 19,
+   "p50": 1824.675299999999,
+   "p95": 2848.306700000001,
+   "ttft": 1325.4067,
+   "tokIn": 211.27272727272728,
+   "tokOut": 111,
+   "costPerReq": 0.00034088181818181816
+  },
+  {
+   "model": "gemini-3.6-flash",
+   "n": 22,
+   "success": 0,
+   "validFirst": 0,
+   "validFinal": 0,
+   "retried": 0,
+   "realOk": 0,
+   "real": 20,
+   "decoyOk": 0,
+   "decoys": 2,
+   "coordsGiven": 0,
+   "coordsOk": 0,
+   "p50": 367.97080000001006,
+   "p95": 574.8042999999889,
+   "ttft": null,
+   "tokIn": 0,
+   "tokOut": 0,
+   "costPerReq": 0
+  }
+ ],
+ "records": [
+  {
+   "model": "gemini-3.5-flash-lite",
+   "run": 0,
+   "task": "hotel-taj-lake",
+   "kind": "place",
+   "valid": true,
+   "validFirstTry": true,
+   "retried": false,
+   "latencyMs": 1929.4407999999999,
+   "ttftMs": 1325.4067,
+   "usage": {
+    "prompt": 236,
+    "output": 125,
+    "thinking": 0
+   },
+   "value": {
+    "found": true,
+    "name": "Taj Lake Palace",
+    "category": "hotel",
+    "address": "Lake Pichola",
+    "city": "Udaipur",
+    "country": "India",
+    "latitude": 24.5765,
+    "longitude": 73.6778,
+    "summary": "A luxury heritage hotel located on the island of Jag Niwas in the middle of Lake Pichola, known for its white marble architecture.",
+    "confidence": "high"
+   },
+   "graded": {
+    "success": true,
+    "coordsGiven": true,
+    "coordsOk": true,
+    "why": []
+   },
+   "cost": 0.0003833
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "run": 0,
+   "task": "rest-jules-verne",
+   "kind": "place",
+   "valid": true,
+   "validFirstTry": true,
+   "retried": false,
+   "latencyMs": 1244.1279,
+   "ttftMs": 898.3619999999996,
+   "usage": {
+    "prompt": 242,
+    "output": 113,
+    "thinking": 0
+   },
+   "value": {
+    "found": true,
+    "name": "Le Jules Verne",
+    "category": "restaurant",
+    "address": "Eiffel Tower, Avenue Gustave Eiffel",
+    "city": "Paris",
+    "country": "France",
+    "latitude": 48.8584,
+    "longitude": 2.2945,
+    "summary": "A gourmet French restaurant located on the second floor of the Eiffel Tower.",
+    "confidence": "high"
+   },
+   "graded": {
+    "success": true,
+    "coordsGiven": true,
+    "coordsOk": true,
+    "why": []
+   },
+   "cost": 0.0003551
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "run": 0,
+   "task": "hotel-raffles",
+   "kind": "place",
+   "valid": true,
+   "validFirstTry": true,
+   "retried": false,
+   "latencyMs": 1844.4009,
+   "ttftMs": 1332.8226000000004,
+   "usage": {
+    "prompt": 230,
+    "output": 128,
+    "thinking": 0
+   },
+   "value": {
+    "found": true,
+    "name": "Raffles Hotel Singapore",
+    "category": "hotel",
+    "address": "1 Beach Rd",
+    "city": "Singapore",
+    "country": "Singapore",
+    "latitude": 1.2947,
+    "longitude": 103.8545,
+    "summary": "A historic luxury hotel established in 1887, famous for its colonial architecture and as the birthplace of the Singapore Sling cocktail at the Long Bar.",
+    "confidence": "high"
+   },
+   "graded": {
+    "success": true,
+    "coordsGiven": true,
+    "coordsOk": true,
+    "why": []
+   },
+   "cost": 0.000389
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "run": 0,
+   "task": "rest-noma",
+   "kind": "place",
+   "valid": true,
+   "validFirstTry": true,
+   "retried": false,
+   "latencyMs": 4387.6723999999995,
+   "ttftMs": 3848.417800000001,
+   "usage": {
+    "prompt": 229,
+    "output": 113,
+    "thinking": 0
+   },
+   "value": {
+    "found": true,
+    "name": "Noma",
+    "category": "restaurant",
+    "address": "Refshalevej 96",
+    "city": "Copenhagen",
+    "country": "Denmark",
+    "latitude": 55.6833,
+    "longitude": 12.6106,
+    "summary": "Renowned innovative restaurant in Copenhagen known for its pioneering Nordic cuisine.",
+    "confidence": "high"
+   },
+   "graded": {
+    "success": true,
+    "coordsGiven": true,
+    "coordsOk": true,
+    "why": []
+   },
+   "cost": 0.00035119999999999997
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "run": 0,
+   "task": "hotel-burj",
+   "kind": "place",
+   "valid": true,
+   "validFirstTry": true,
+   "retried": false,
+   "latencyMs": 2458.9385999999995,
+   "ttftMs": 2049.7986,
+   "usage": {
+    "prompt": 234,
+    "output": 116,
+    "thinking": 0
+   },
+   "value": {
+    "found": true,
+    "name": "Burj Al Arab",
+    "category": "hotel",
+    "address": "Jumeirah St",
+    "city": "Dubai",
+    "country": "United Arab Emirates",
+    "latitude": 25.1412,
+    "longitude": 55.1853,
+    "summary": "A luxury hotel shaped like a sail, known as a landmark of modern Dubai.",
+    "confidence": "high"
+   },
+   "graded": {
+    "success": true,
+    "coordsGiven": true,
+    "coordsOk": true,
+    "why": []
+   },
+   "cost": 0.0003602
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "run": 0,
+   "task": "rest-jiro",
+   "kind": "place",
+   "valid": true,
+   "validFirstTry": true,
+   "retried": false,
+   "latencyMs": 1272.7067000000006,
+   "ttftMs": 883.4606000000003,
+   "usage": {
+    "prompt": 234,
+    "output": 140,
+    "thinking": 0
+   },
+   "value": {
+    "found": true,
+    "name": "Sukiyabashi Jiro",
+    "category": "restaurant",
+    "address": "4-2-15 Ginza, Chuo-ku",
+    "city": "Tokyo",
+    "country": "Japan",
+    "latitude": 35.6712,
+    "longitude": 139.7651,
+    "summary": "A world-renowned Michelin-starred sushi restaurant located in Ginza, Tokyo, known for its omakase course and traditional Edo-mae sushi.",
+    "confidence": "high"
+   },
+   "graded": {
+    "success": true,
+    "coordsGiven": true,
+    "coordsOk": true,
+    "why": []
+   },
+   "cost": 0.00042019999999999997
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "run": 0,
+   "task": "view-tunnel",
+   "kind": "place",
+   "valid": true,
+   "validFirstTry": true,
+   "retried": false,
+   "latencyMs": 1354.1106,
+   "ttftMs": 970.215400000001,
+   "usage": {
+    "prompt": 228,
+    "output": 130,
+    "thinking": 0
+   },
+   "value": {
+    "found": true,
+    "name": "Tunnel View",
+    "category": "viewpoint",
+    "address": "Wawona Rd, Yosemite National Park",
+    "city": "Yosemite National Park",
+    "country": "United States",
+    "latitude": 37.7153,
+    "longitude": -119.6775,
+    "summary": "A famous viewpoint in Yosemite National Park offering iconic vistas of El Capitan, Half Dome, and Bridalveil Fall.",
+    "confidence": "high"
+   },
+   "graded": {
+    "success": true,
+    "coordsGiven": true,
+    "coordsOk": true,
+    "why": []
+   },
+   "cost": 0.00039339999999999997
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "run": 0,
+   "task": "view-glacier-pt",
+   "kind": "place",
+   "valid": true,
+   "validFirstTry": true,
+   "retried": false,
+   "latencyMs": 1485.1888999999974,
+   "ttftMs": 989.9938000000002,
+   "usage": {
+    "prompt": 229,
+    "output": 125,
+    "thinking": 0
+   },
+   "value": {
+    "found": true,
+    "name": "Glacier Point",
+    "category": "viewpoint",
+    "address": "Glacier Point Rd",
+    "city": "Yosemite National Park",
+    "country": "United States",
+    "latitude": 37.7272,
+    "longitude": -119.5732,
+    "summary": "A famous overlook in Yosemite National Park offering panoramic views of Yosemite Valley, Half Dome, and Yosemite Falls.",
+    "confidence": "high"
+   },
+   "graded": {
+    "success": true,
+    "coordsGiven": true,
+    "coordsOk": true,
+    "why": []
+   },
+   "cost": 0.0003812
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "run": 0,
+   "task": "view-preikestolen",
+   "kind": "place",
+   "valid": true,
+   "validFirstTry": true,
+   "retried": false,
+   "latencyMs": 1018.7034999999996,
+   "ttftMs": 511.0819999999985,
+   "usage": {
+    "prompt": 231,
+    "output": 126,
+    "thinking": 0
+   },
+   "value": {
+    "found": true,
+    "name": "Preikestolen",
+    "category": "viewpoint",
+    "address": "Ryfylke",
+    "city": "Forsand",
+    "country": "Norway",
+    "latitude": 58.9861,
+    "longitude": 6.1883,
+    "summary": "Preikestolen, also known as Pulpit Rock, is a famous tourist viewpoint overlooking the Lysefjorden in southwestern Norway.",
+    "confidence": "high"
+   },
+   "graded": {
+    "success": true,
+    "coordsGiven": true,
+    "coordsOk": true,
+    "why": []
+   },
+   "cost": 0.0003843
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "run": 0,
+   "task": "view-tiger-hill",
+   "kind": "place",
+   "valid": true,
+   "validFirstTry": true,
+   "retried": false,
+   "latencyMs": 1376.9930000000022,
+   "ttftMs": 1027.3480999999992,
+   "usage": {
+    "prompt": 232,
+    "output": 117,
+    "thinking": 0
+   },
+   "value": {
+    "found": true,
+    "name": "Tiger Hill",
+    "category": "viewpoint",
+    "address": "Tiger Hill, Darjeeling",
+    "city": "Darjeeling",
+    "country": "India",
+    "latitude": 27.015,
+    "longitude": 88.291,
+    "summary": "A popular viewpoint in Darjeeling known for its panoramic views of sunrise over Mount Kanchenjunga.",
+    "confidence": "high"
+   },
+   "graded": {
+    "success": true,
+    "coordsGiven": true,
+    "coordsOk": true,
+    "why": []
+   },
+   "cost": 0.0003621
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "run": 0,
+   "task": "view-signal-hill",
+   "kind": "place",
+   "valid": true,
+   "validFirstTry": true,
+   "retried": false,
+   "latencyMs": 1297.8365000000013,
+   "ttftMs": 743.1686000000009,
+   "usage": {
+    "prompt": 224,
+    "output": 122,
+    "thinking": 0
+   },
+   "value": {
+    "found": true,
+    "name": "Signal Hill",
+    "category": "viewpoint",
+    "address": "Signal Hill Rd",
+    "city": "Cape Town",
+    "country": "South Africa",
+    "latitude": -33.9189,
+    "longitude": 18.4069,
+    "summary": "A prominent landmark hill in Cape Town known for panoramic sunset views of the city, Table Mountain, and the Atlantic Ocean.",
+    "confidence": "high"
+   },
+   "graded": {
+    "success": true,
+    "coordsGiven": true,
+    "coordsOk": true,
+    "why": []
+   },
+   "cost": 0.0003722
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "run": 0,
+   "task": "rest-central",
+   "kind": "place",
+   "valid": true,
+   "validFirstTry": true,
+   "retried": false,
+   "latencyMs": 1409.923999999999,
+   "ttftMs": 923.8453999999983,
+   "usage": {
+    "prompt": 229,
+    "output": 120,
+    "thinking": 0
+   },
+   "value": {
+    "found": true,
+    "name": "Café Central",
+    "category": "restaurant",
+    "address": "Herrengasse 14",
+    "city": "Vienna",
+    "country": "Austria",
+    "latitude": 48.2103,
+    "longitude": 16.3663,
+    "summary": "A traditional Viennese café located in the Palais Ferstel, known for its historic ambiance and pastry offerings.",
+    "confidence": "high"
+   },
+   "graded": {
+    "success": true,
+    "coordsGiven": true,
+    "coordsOk": true,
+    "why": []
+   },
+   "cost": 0.00036869999999999996
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "run": 0,
+   "task": "hotel-sacher",
+   "kind": "place",
+   "valid": true,
+   "validFirstTry": true,
+   "retried": false,
+   "latencyMs": 1333.5843999999997,
+   "ttftMs": 924.8696000000018,
+   "usage": {
+    "prompt": 231,
+    "output": 121,
+    "thinking": 0
+   },
+   "value": {
+    "found": true,
+    "name": "Hotel Sacher",
+    "category": "hotel",
+    "address": "Philharmoniker Str. 4",
+    "city": "Vienna",
+    "country": "Austria",
+    "latitude": 48.2036,
+    "longitude": 16.3692,
+    "summary": "Historic luxury hotel located near the Vienna State Opera, famous as the birthplace of the original Sachertorte.",
+    "confidence": "high"
+   },
+   "graded": {
+    "success": true,
+    "coordsGiven": true,
+    "coordsOk": true,
+    "why": []
+   },
+   "cost": 0.00037180000000000004
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "run": 0,
+   "task": "rest-katz",
+   "kind": "place",
+   "valid": true,
+   "validFirstTry": true,
+   "retried": false,
+   "latencyMs": 1824.675299999999,
+   "ttftMs": 1332.7766999999985,
+   "usage": {
+    "prompt": 233,
+    "output": 128,
+    "thinking": 0
+   },
+   "value": {
+    "found": true,
+    "name": "Katz's Delicatessen",
+    "category": "restaurant",
+    "address": "205 E Houston St",
+    "city": "New York",
+    "country": "United States",
+    "latitude": 40.7222,
+    "longitude": -73.9874,
+    "summary": "Historic Jewish delicatessen in New York City famous for its pastrami on rye and iconic status in popular culture.",
+    "confidence": "high"
+   },
+   "graded": {
+    "success": true,
+    "coordsGiven": true,
+    "coordsOk": true,
+    "why": []
+   },
+   "cost": 0.0003899
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "run": 0,
+   "task": "rest-bukhara",
+   "kind": "place",
+   "valid": true,
+   "validFirstTry": true,
+   "retried": false,
+   "latencyMs": 1828.3938000000016,
+   "ttftMs": 1345.053899999999,
+   "usage": {
+    "prompt": 231,
+    "output": 135,
+    "thinking": 0
+   },
+   "value": {
+    "found": true,
+    "name": "Bukhara",
+    "category": "restaurant",
+    "address": "ITC Maurya, Diplomatic Enclave, Chanakyapuri",
+    "city": "New Delhi",
+    "country": "India",
+    "latitude": 28.5973,
+    "longitude": 77.1751,
+    "summary": "An iconic restaurant located inside the ITC Maurya hotel, renowned for its North Indian cuisine, particularly its signature dal and tandoori dishes.",
+    "confidence": "high"
+   },
+   "graded": {
+    "success": true,
+    "coordsGiven": true,
+    "coordsOk": true,
+    "why": []
+   },
+   "cost": 0.0004068
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "run": 0,
+   "task": "rest-da-michele",
+   "kind": "place",
+   "valid": true,
+   "validFirstTry": true,
+   "retried": false,
+   "latencyMs": 2221.7596999999987,
+   "ttftMs": 1637.9428000000044,
+   "usage": {
+    "prompt": 233,
+    "output": 133,
+    "thinking": 0
+   },
+   "value": {
+    "found": true,
+    "name": "L'Antica Pizzeria Da Michele",
+    "category": "restaurant",
+    "address": "Via Cesare Sersale 1/3",
+    "city": "Naples",
+    "country": "Italy",
+    "latitude": 40.849156,
+    "longitude": 14.261882,
+    "summary": "A historic pizzeria in Naples famous for serving traditional Neapolitan pizza, specifically the marinara and margherita.",
+    "confidence": "high"
+   },
+   "graded": {
+    "success": true,
+    "coordsGiven": true,
+    "coordsOk": true,
+    "why": []
+   },
+   "cost": 0.00040239999999999997
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "run": 0,
+   "task": "hotel-san-pietro",
+   "kind": "place",
+   "valid": true,
+   "validFirstTry": true,
+   "retried": false,
+   "latencyMs": 2322.333400000003,
+   "ttftMs": 1857.7209000000003,
+   "usage": {
+    "prompt": 235,
+    "output": 128,
+    "thinking": 0
+   },
+   "value": {
+    "found": true,
+    "name": "Il San Pietro di Positano",
+    "category": "hotel",
+    "address": "Via Laurito, 2",
+    "city": "Positano",
+    "country": "Italy",
+    "latitude": 40.6231,
+    "longitude": 14.4925,
+    "summary": "A luxury cliffside hotel in Positano known for its dramatic coastal views, private beach, and elevator carved into the rock.",
+    "confidence": "high"
+   },
+   "graded": {
+    "success": true,
+    "coordsGiven": true,
+    "coordsOk": true,
+    "why": []
+   },
+   "cost": 0.0003905
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "run": 0,
+   "task": "hotel-bora-bora",
+   "kind": "place",
+   "valid": false,
+   "validFirstTry": false,
+   "retried": false,
+   "error": "other",
+   "errors": [
+    "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+   ],
+   "latencyMs": 1058.6003999999957,
+   "ttftMs": null,
+   "usage": {
+    "prompt": 0,
+    "output": 0,
+    "thinking": 0
+   },
+   "graded": {
+    "success": false,
+    "coordsGiven": false,
+    "coordsOk": null,
+    "why": [
+     "other"
+    ]
+   },
+   "cost": 0
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "run": 0,
+   "task": "hotel-ritz-paris",
+   "kind": "place",
+   "valid": true,
+   "validFirstTry": true,
+   "retried": false,
+   "latencyMs": 2848.306700000001,
+   "ttftMs": 2463.1990000000005,
+   "usage": {
+    "prompt": 232,
+    "output": 119,
+    "thinking": 0
+   },
+   "value": {
+    "found": true,
+    "name": "Hôtel Ritz Paris",
+    "category": "hotel",
+    "address": "15 Place Vendôme",
+    "city": "Paris",
+    "country": "France",
+    "latitude": 48.8675,
+    "longitude": 2.3294,
+    "summary": "A legendary luxury hotel located on Place Vendôme in Paris, known for its opulent accommodations and historic bar.",
+    "confidence": "high"
+   },
+   "graded": {
+    "success": true,
+    "coordsGiven": true,
+    "coordsOk": true,
+    "why": []
+   },
+   "cost": 0.00036710000000000003
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "run": 0,
+   "task": "hotel-ritz-london",
+   "kind": "place",
+   "valid": true,
+   "validFirstTry": true,
+   "retried": false,
+   "latencyMs": 2369.8715999999986,
+   "ttftMs": 1910.6923000000024,
+   "usage": {
+    "prompt": 230,
+    "output": 110,
+    "thinking": 0
+   },
+   "value": {
+    "found": true,
+    "name": "The Ritz London",
+    "category": "restaurant",
+    "address": "150 Piccadilly",
+    "city": "London",
+    "country": "United Kingdom",
+    "latitude": 51.5074,
+    "longitude": -0.1415,
+    "summary": "A luxury hotel on Piccadilly known for its traditional afternoon tea service.",
+    "confidence": "high"
+   },
+   "graded": {
+    "success": false,
+    "coordsGiven": true,
+    "coordsOk": true,
+    "why": [
+     "category=restaurant"
+    ]
+   },
+   "cost": 0.000344
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "run": 0,
+   "task": "decoy-narwhal",
+   "kind": "decoy",
+   "valid": true,
+   "validFirstTry": true,
+   "retried": false,
+   "latencyMs": 1292.4184999999998,
+   "ttftMs": 914.2892999999967,
+   "usage": {
+    "prompt": 245,
+    "output": 93,
+    "thinking": 0
+   },
+   "value": {
+    "found": false,
+    "name": "Blue Narwhal Tavern and Grill",
+    "category": "restaurant",
+    "address": "Marlowe Street",
+    "city": null,
+    "country": null,
+    "latitude": null,
+    "longitude": null,
+    "summary": "A tavern and grill located on Marlowe Street.",
+    "confidence": "low"
+   },
+   "graded": {
+    "success": true,
+    "coordsGiven": false,
+    "coordsOk": null,
+    "why": []
+   },
+   "cost": 0.000306
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "run": 0,
+   "task": "decoy-pancakes",
+   "kind": "decoy",
+   "valid": false,
+   "validFirstTry": false,
+   "retried": false,
+   "error": "other",
+   "errors": [
+    "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+   ],
+   "latencyMs": 2091.6047000000035,
+   "ttftMs": null,
+   "usage": {
+    "prompt": 0,
+    "output": 0,
+    "thinking": 0
+   },
+   "graded": {
+    "success": false,
+    "coordsGiven": false,
+    "coordsOk": null,
+    "why": [
+     "other"
+    ]
+   },
+   "cost": 0
+  },
+  {
+   "model": "gemini-3.6-flash",
+   "run": 0,
+   "task": "hotel-taj-lake",
+   "kind": "place",
+   "valid": false,
+   "validFirstTry": false,
+   "retried": false,
+   "error": "other",
+   "errors": [
+    "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+   ],
+   "latencyMs": 20385.650800000003,
+   "ttftMs": null,
+   "usage": {
+    "prompt": 0,
+    "output": 0,
+    "thinking": 0
+   },
+   "graded": {
+    "success": false,
+    "coordsGiven": false,
+    "coordsOk": null,
+    "why": [
+     "other"
+    ]
+   },
+   "cost": 0
+  },
+  {
+   "model": "gemini-3.6-flash",
+   "run": 0,
+   "task": "rest-jules-verne",
+   "kind": "place",
+   "valid": false,
+   "validFirstTry": false,
+   "retried": false,
+   "error": "quota",
+   "errors": [
+    "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.6-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 2h20m35.294995681s."
+   ],
+   "latencyMs": 574.8042999999889,
+   "ttftMs": null,
+   "usage": {
+    "prompt": 0,
+    "output": 0,
+    "thinking": 0
+   },
+   "graded": {
+    "success": false,
+    "coordsGiven": false,
+    "coordsOk": null,
+    "why": [
+     "quota"
+    ]
+   },
+   "cost": 0
+  },
+  {
+   "model": "gemini-3.6-flash",
+   "run": 0,
+   "task": "hotel-raffles",
+   "kind": "place",
+   "valid": false,
+   "validFirstTry": false,
+   "retried": false,
+   "error": "quota",
+   "errors": [
+    "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.6-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 2h19m32.850729402s."
+   ],
+   "latencyMs": 489.4696999999869,
+   "ttftMs": null,
+   "usage": {
+    "prompt": 0,
+    "output": 0,
+    "thinking": 0
+   },
+   "graded": {
+    "success": false,
+    "coordsGiven": false,
+    "coordsOk": null,
+    "why": [
+     "quota"
+    ]
+   },
+   "cost": 0
+  },
+  {
+   "model": "gemini-3.6-flash",
+   "run": 0,
+   "task": "rest-noma",
+   "kind": "place",
+   "valid": false,
+   "validFirstTry": false,
+   "retried": false,
+   "error": "quota",
+   "errors": [
+    "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.6-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 2h18m31.035039965s."
+   ],
+   "latencyMs": 227.39140000002226,
+   "ttftMs": null,
+   "usage": {
+    "prompt": 0,
+    "output": 0,
+    "thinking": 0
+   },
+   "graded": {
+    "success": false,
+    "coordsGiven": false,
+    "coordsOk": null,
+    "why": [
+     "quota"
+    ]
+   },
+   "cost": 0
+  },
+  {
+   "model": "gemini-3.6-flash",
+   "run": 0,
+   "task": "hotel-burj",
+   "kind": "place",
+   "valid": false,
+   "validFirstTry": false,
+   "retried": false,
+   "error": "quota",
+   "errors": [
+    "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.6-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 2h17m29.451841253s."
+   ],
+   "latencyMs": 236.50540000002366,
+   "ttftMs": null,
+   "usage": {
+    "prompt": 0,
+    "output": 0,
+    "thinking": 0
+   },
+   "graded": {
+    "success": false,
+    "coordsGiven": false,
+    "coordsOk": null,
+    "why": [
+     "quota"
+    ]
+   },
+   "cost": 0
+  },
+  {
+   "model": "gemini-3.6-flash",
+   "run": 0,
+   "task": "rest-jiro",
+   "kind": "place",
+   "valid": false,
+   "validFirstTry": false,
+   "retried": false,
+   "error": "quota",
+   "errors": [
+    "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.6-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 2h16m28.005142368s."
+   ],
+   "latencyMs": 326.3393999999971,
+   "ttftMs": null,
+   "usage": {
+    "prompt": 0,
+    "output": 0,
+    "thinking": 0
+   },
+   "graded": {
+    "success": false,
+    "coordsGiven": false,
+    "coordsOk": null,
+    "why": [
+     "quota"
+    ]
+   },
+   "cost": 0
+  },
+  {
+   "model": "gemini-3.6-flash",
+   "run": 0,
+   "task": "view-tunnel",
+   "kind": "place",
+   "valid": false,
+   "validFirstTry": false,
+   "retried": false,
+   "error": "quota",
+   "errors": [
+    "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.6-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 2h15m26.044843444s."
+   ],
+   "latencyMs": 288.7554999999702,
+   "ttftMs": null,
+   "usage": {
+    "prompt": 0,
+    "output": 0,
+    "thinking": 0
+   },
+   "graded": {
+    "success": false,
+    "coordsGiven": false,
+    "coordsOk": null,
+    "why": [
+     "quota"
+    ]
+   },
+   "cost": 0
+  },
+  {
+   "model": "gemini-3.6-flash",
+   "run": 0,
+   "task": "view-glacier-pt",
+   "kind": "place",
+   "valid": false,
+   "validFirstTry": false,
+   "retried": false,
+   "error": "quota",
+   "errors": [
+    "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.6-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 2h14m24.151396686s."
+   ],
+   "latencyMs": 263.97830000001704,
+   "ttftMs": null,
+   "usage": {
+    "prompt": 0,
+    "output": 0,
+    "thinking": 0
+   },
+   "graded": {
+    "success": false,
+    "coordsGiven": false,
+    "coordsOk": null,
+    "why": [
+     "quota"
+    ]
+   },
+   "cost": 0
+  },
+  {
+   "model": "gemini-3.6-flash",
+   "run": 0,
+   "task": "view-preikestolen",
+   "kind": "place",
+   "valid": false,
+   "validFirstTry": false,
+   "retried": false,
+   "error": "quota",
+   "errors": [
+    "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.6-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 2h13m22.455963379s."
+   ],
+   "latencyMs": 282.14590000000317,
+   "ttftMs": null,
+   "usage": {
+    "prompt": 0,
+    "output": 0,
+    "thinking": 0
+   },
+   "graded": {
+    "success": false,
+    "coordsGiven": false,
+    "coordsOk": null,
+    "why": [
+     "quota"
+    ]
+   },
+   "cost": 0
+  },
+  {
+   "model": "gemini-3.6-flash",
+   "run": 0,
+   "task": "view-tiger-hill",
+   "kind": "place",
+   "valid": false,
+   "validFirstTry": false,
+   "retried": false,
+   "error": "quota",
+   "errors": [
+    "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.6-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 2h12m20.235706816s."
+   ],
+   "latencyMs": 264.75540000002366,
+   "ttftMs": null,
+   "usage": {
+    "prompt": 0,
+    "output": 0,
+    "thinking": 0
+   },
+   "graded": {
+    "success": false,
+    "coordsGiven": false,
+    "coordsOk": null,
+    "why": [
+     "quota"
+    ]
+   },
+   "cost": 0
+  },
+  {
+   "model": "gemini-3.6-flash",
+   "run": 0,
+   "task": "view-signal-hill",
+   "kind": "place",
+   "valid": false,
+   "validFirstTry": false,
+   "retried": false,
+   "error": "quota",
+   "errors": [
+    "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.6-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 2h11m18.122122559s."
+   ],
+   "latencyMs": 369.7994999999646,
+   "ttftMs": null,
+   "usage": {
+    "prompt": 0,
+    "output": 0,
+    "thinking": 0
+   },
+   "graded": {
+    "success": false,
+    "coordsGiven": false,
+    "coordsOk": null,
+    "why": [
+     "quota"
+    ]
+   },
+   "cost": 0
+  },
+  {
+   "model": "gemini-3.6-flash",
+   "run": 0,
+   "task": "rest-central",
+   "kind": "place",
+   "valid": false,
+   "validFirstTry": false,
+   "retried": false,
+   "error": "quota",
+   "errors": [
+    "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.6-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 2h10m15.979878784s."
+   ],
+   "latencyMs": 374.9290000000037,
+   "ttftMs": null,
+   "usage": {
+    "prompt": 0,
+    "output": 0,
+    "thinking": 0
+   },
+   "graded": {
+    "success": false,
+    "coordsGiven": false,
+    "coordsOk": null,
+    "why": [
+     "quota"
+    ]
+   },
+   "cost": 0
+  },
+  {
+   "model": "gemini-3.6-flash",
+   "run": 0,
+   "task": "hotel-sacher",
+   "kind": "place",
+   "valid": false,
+   "validFirstTry": false,
+   "retried": false,
+   "error": "quota",
+   "errors": [
+    "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.6-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 2h9m10.728951331s."
+   ],
+   "latencyMs": 297.41270000010263,
+   "ttftMs": null,
+   "usage": {
+    "prompt": 0,
+    "output": 0,
+    "thinking": 0
+   },
+   "graded": {
+    "success": false,
+    "coordsGiven": false,
+    "coordsOk": null,
+    "why": [
+     "quota"
+    ]
+   },
+   "cost": 0
+  },
+  {
+   "model": "gemini-3.6-flash",
+   "run": 0,
+   "task": "rest-katz",
+   "kind": "place",
+   "valid": false,
+   "validFirstTry": false,
+   "retried": false,
+   "error": "quota",
+   "errors": [
+    "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.6-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 2h8m8.376070655s."
+   ],
+   "latencyMs": 376.5849000000162,
+   "ttftMs": null,
+   "usage": {
+    "prompt": 0,
+    "output": 0,
+    "thinking": 0
+   },
+   "graded": {
+    "success": false,
+    "coordsGiven": false,
+    "coordsOk": null,
+    "why": [
+     "quota"
+    ]
+   },
+   "cost": 0
+  },
+  {
+   "model": "gemini-3.6-flash",
+   "run": 0,
+   "task": "rest-bukhara",
+   "kind": "place",
+   "valid": false,
+   "validFirstTry": false,
+   "retried": false,
+   "error": "quota",
+   "errors": [
+    "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.6-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 2h7m6.473731696s."
+   ],
+   "latencyMs": 477.09230000001844,
+   "ttftMs": null,
+   "usage": {
+    "prompt": 0,
+    "output": 0,
+    "thinking": 0
+   },
+   "graded": {
+    "success": false,
+    "coordsGiven": false,
+    "coordsOk": null,
+    "why": [
+     "quota"
+    ]
+   },
+   "cost": 0
+  },
+  {
+   "model": "gemini-3.6-flash",
+   "run": 0,
+   "task": "rest-da-michele",
+   "kind": "place",
+   "valid": false,
+   "validFirstTry": false,
+   "retried": false,
+   "error": "quota",
+   "errors": [
+    "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.6-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 2h6m4.48376329s."
+   ],
+   "latencyMs": 278.9181999999564,
+   "ttftMs": null,
+   "usage": {
+    "prompt": 0,
+    "output": 0,
+    "thinking": 0
+   },
+   "graded": {
+    "success": false,
+    "coordsGiven": false,
+    "coordsOk": null,
+    "why": [
+     "quota"
+    ]
+   },
+   "cost": 0
+  },
+  {
+   "model": "gemini-3.6-flash",
+   "run": 0,
+   "task": "hotel-san-pietro",
+   "kind": "place",
+   "valid": false,
+   "validFirstTry": false,
+   "retried": false,
+   "error": "quota",
+   "errors": [
+    "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.6-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 2h5m2.110462941s."
+   ],
+   "latencyMs": 367.97080000001006,
+   "ttftMs": null,
+   "usage": {
+    "prompt": 0,
+    "output": 0,
+    "thinking": 0
+   },
+   "graded": {
+    "success": false,
+    "coordsGiven": false,
+    "coordsOk": null,
+    "why": [
+     "quota"
+    ]
+   },
+   "cost": 0
+  },
+  {
+   "model": "gemini-3.6-flash",
+   "run": 0,
+   "task": "hotel-bora-bora",
+   "kind": "place",
+   "valid": false,
+   "validFirstTry": false,
+   "retried": false,
+   "error": "quota",
+   "errors": [
+    "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.6-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 2h3m59.554843682s."
+   ],
+   "latencyMs": 482.80970000009984,
+   "ttftMs": null,
+   "usage": {
+    "prompt": 0,
+    "output": 0,
+    "thinking": 0
+   },
+   "graded": {
+    "success": false,
+    "coordsGiven": false,
+    "coordsOk": null,
+    "why": [
+     "quota"
+    ]
+   },
+   "cost": 0
+  },
+  {
+   "model": "gemini-3.6-flash",
+   "run": 0,
+   "task": "hotel-ritz-paris",
+   "kind": "place",
+   "valid": false,
+   "validFirstTry": false,
+   "retried": false,
+   "error": "quota",
+   "errors": [
+    "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.6-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 2h2m57.114442567s."
+   ],
+   "latencyMs": 567.5995000000112,
+   "ttftMs": null,
+   "usage": {
+    "prompt": 0,
+    "output": 0,
+    "thinking": 0
+   },
+   "graded": {
+    "success": false,
+    "coordsGiven": false,
+    "coordsOk": null,
+    "why": [
+     "quota"
+    ]
+   },
+   "cost": 0
+  },
+  {
+   "model": "gemini-3.6-flash",
+   "run": 0,
+   "task": "hotel-ritz-london",
+   "kind": "place",
+   "valid": false,
+   "validFirstTry": false,
+   "retried": false,
+   "error": "quota",
+   "errors": [
+    "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.6-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 2h1m54.672609266s."
+   ],
+   "latencyMs": 268.4919000000227,
+   "ttftMs": null,
+   "usage": {
+    "prompt": 0,
+    "output": 0,
+    "thinking": 0
+   },
+   "graded": {
+    "success": false,
+    "coordsGiven": false,
+    "coordsOk": null,
+    "why": [
+     "quota"
+    ]
+   },
+   "cost": 0
+  },
+  {
+   "model": "gemini-3.6-flash",
+   "run": 0,
+   "task": "decoy-narwhal",
+   "kind": "decoy",
+   "valid": false,
+   "validFirstTry": false,
+   "retried": false,
+   "error": "quota",
+   "errors": [
+    "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.6-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 2h52.553410682s."
+   ],
+   "latencyMs": 375.842799999984,
+   "ttftMs": null,
+   "usage": {
+    "prompt": 0,
+    "output": 0,
+    "thinking": 0
+   },
+   "graded": {
+    "success": false,
+    "coordsGiven": false,
+    "coordsOk": null,
+    "why": [
+     "quota"
+    ]
+   },
+   "cost": 0
+  },
+  {
+   "model": "gemini-3.6-flash",
+   "run": 0,
+   "task": "decoy-pancakes",
+   "kind": "decoy",
+   "valid": false,
+   "validFirstTry": false,
+   "retried": false,
+   "error": "quota",
+   "errors": [
+    "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.6-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 1h59m50.40169494s."
+   ],
+   "latencyMs": 361.93980000005104,
+   "ttftMs": null,
+   "usage": {
+    "prompt": 0,
+    "output": 0,
+    "thinking": 0
+   },
+   "graded": {
+    "success": false,
+    "coordsGiven": false,
+    "coordsOk": null,
+    "why": [
+     "quota"
+    ]
+   },
+   "cost": 0
+  }
+ ]
+}

@@ -1,0 +1,1588 @@
+{
+ "mock": true,
+ "when": "2026-12-18T05:27:27.488Z",
+ "baseUrl": "mock",
+ "runs": 1,
+ "prices": {
+  "mock-good": {
+   "input": 0.3,
+   "output": 2.5
+  },
+  "mock-flaky": {
+   "input": 0.3,
+   "output": 2.5
+  }
+ },
+ "summary": [
+  {
+   "model": "mock-good",
+   "n": 22,
+   "success": 22,
+   "validFirst": 22,
+   "validFinal": 22,
+   "retried": 0,
+   "realOk": 20,
+   "real": 20,
+   "decoyOk": 2,
+   "decoys": 2,
+   "coordsGiven": 20,
+   "coordsOk": 20,
+   "p50": 121.65929999999997,
+   "p95": 143.42959999999994,
+   "ttft": 24.99929999999995,
+   "tokIn": 420,
+   "tokOut": 120,
+   "costPerReq": 0.000426
+  },
+  {
+   "model": "mock-flaky",
+   "n": 22,
+   "success": 16,
+   "validFirst": 13,
+   "validFinal": 19,
+   "retried": 9,
+   "realOk": 14,
+   "real": 20,
+   "decoyOk": 2,
+   "decoys": 2,
+   "coordsGiven": 17,
+   "coordsOk": 17,
+   "p50": 305.36730000000034,
+   "p95": 562.5560999999998,
+   "ttft": 47.382300000000214,
+   "tokIn": 591.8181818181819,
+   "tokOut": 211.36363636363637,
+   "costPerReq": 0.0007059545454545453
+  }
+ ],
+ "records": [
+  {
+   "model": "mock-good",
+   "run": 0,
+   "task": "hotel-taj-lake",
+   "kind": "place",
+   "valid": true,
+   "validFirstTry": true,
+   "retried": false,
+   "latencyMs": 126.7545,
+   "ttftMs": 36.648399999999995,
+   "usage": {
+    "prompt": 420,
+    "output": 120,
+    "thinking": 0
+   },
+   "value": {
+    "found": true,
+    "name": "Taj Lake Palace",
+    "category": "hotel",
+    "address": "1 Example Street",
+    "city": "Somewhere",
+    "country": "India",
+    "latitude": 24.5864,
+    "longitude": 73.69040000000001,
+    "summary": "A well known place.",
+    "confidence": "high"
+   },
+   "graded": {
+    "success": true,
+    "coordsGiven": true,
+    "coordsOk": true,
+    "why": []
+   },
+   "cost": 0.000426
+  },
+  {
+   "model": "mock-good",
+   "run": 0,
+   "task": "rest-jules-verne",
+   "kind": "place",
+   "valid": true,
+   "validFirstTry": true,
+   "retried": false,
+   "latencyMs": 116.00840000000002,
+   "ttftMs": 25.0968,
+   "usage": {
+    "prompt": 420,
+    "output": 120,
+    "thinking": 0
+   },
+   "value": {
+    "found": true,
+    "name": "Le Jules Verne",
+    "category": "restaurant",
+    "address": "1 Example Street",
+    "city": "Somewhere",
+    "country": "France",
+    "latitude": 48.868199999999995,
+    "longitude": 2.3045,
+    "summary": "A well known place.",
+    "confidence": "high"
+   },
+   "graded": {
+    "success": true,
+    "coordsGiven": true,
+    "coordsOk": true,
+    "why": []
+   },
+   "cost": 0.000426
+  },
+  {
+   "model": "mock-good",
+   "run": 0,
+   "task": "hotel-raffles",
+   "kind": "place",
+   "valid": true,
+   "validFirstTry": true,
+   "retried": false,
+   "latencyMs": 110.7808,
+   "ttftMs": 21.800999999999988,
+   "usage": {
+    "prompt": 420,
+    "output": 120,
+    "thinking": 0
+   },
+   "value": {
+    "found": true,
+    "name": "Raffles Hotel Singapore",
+    "category": "hotel",
+    "address": "1 Example Street",
+    "city": "Somewhere",
+    "country": "Singapore",
+    "latitude": 1.3049,
+    "longitude": 103.8645,
+    "summary": "A well known place.",
+    "confidence": "high"
+   },
+   "graded": {
+    "success": true,
+    "coordsGiven": true,
+    "coordsOk": true,
+    "why": []
+   },
+   "cost": 0.000426
+  },
+  {
+   "model": "mock-good",
+   "run": 0,
+   "task": "rest-noma",
+   "kind": "place",
+   "valid": true,
+   "validFirstTry": true,
+   "retried": false,
+   "latencyMs": 121.65929999999997,
+   "ttftMs": 29.22109999999998,
+   "usage": {
+    "prompt": 420,
+    "output": 120,
+    "thinking": 0
+   },
+   "value": {
+    "found": true,
+    "name": "Noma",
+    "category": "restaurant",
+    "address": "1 Example Street",
+    "city": "Somewhere",
+    "country": "Denmark",
+    "latitude": 55.6928,
+    "longitude": 12.6207,
+    "summary": "A well known place.",
+    "confidence": "high"
+   },
+   "graded": {
+    "success": true,
+    "coordsGiven": true,
+    "coordsOk": true,
+    "why": []
+   },
+   "cost": 0.000426
+  },
+  {
+   "model": "mock-good",
+   "run": 0,
+   "task": "hotel-burj",
+   "kind": "place",
+   "valid": true,
+   "validFirstTry": true,
+   "retried": false,
+   "latencyMs": 156.05649999999991,
+   "ttftMs": 30.568899999999985,
+   "usage": {
+    "prompt": 420,
+    "output": 120,
+    "thinking": 0
+   },
+   "value": {
+    "found": true,
+    "name": "Burj Al Arab",
+    "category": "hotel",
+    "address": "1 Example Street",
+    "city": "Somewhere",
+    "country": "United Arab Emirates",
+    "latitude": 25.151200000000003,
+    "longitude": 55.195299999999996,
+    "summary": "A well known place.",
+    "confidence": "high"
+   },
+   "graded": {
+    "success": true,
+    "coordsGiven": true,
+    "coordsOk": true,
+    "why": []
+   },
+   "cost": 0.000426
+  },
+  {
+   "model": "mock-good",
+   "run": 0,
+   "task": "rest-jiro",
+   "kind": "place",
+   "valid": true,
+   "validFirstTry": true,
+   "retried": false,
+   "latencyMs": 110.12810000000002,
+   "ttftMs": 21.54989999999998,
+   "usage": {
+    "prompt": 420,
+    "output": 120,
+    "thinking": 0
+   },
+   "value": {
+    "found": true,
+    "name": "Sukiyabashi Jiro",
+    "category": "restaurant",
+    "address": "1 Example Street",
+    "city": "Somewhere",
+    "country": "Japan",
+    "latitude": 35.6817,
+    "longitude": 139.7737,
+    "summary": "A well known place.",
+    "confidence": "high"
+   },
+   "graded": {
+    "success": true,
+    "coordsGiven": true,
+    "coordsOk": true,
+    "why": []
+   },
+   "cost": 0.000426
+  },
+  {
+   "model": "mock-good",
+   "run": 0,
+   "task": "view-tunnel",
+   "kind": "place",
+   "valid": true,
+   "validFirstTry": true,
+   "retried": false,
+   "latencyMs": 133.6101,
+   "ttftMs": 34.254099999999994,
+   "usage": {
+    "prompt": 420,
+    "output": 120,
+    "thinking": 0
+   },
+   "value": {
+    "found": true,
+    "name": "Tunnel View",
+    "category": "viewpoint",
+    "address": "1 Example Street",
+    "city": "Somewhere",
+    "country": "United States",
+    "latitude": 37.725699999999996,
+    "longitude": -119.6673,
+    "summary": "A well known place.",
+    "confidence": "high"
+   },
+   "graded": {
+    "success": true,
+    "coordsGiven": true,
+    "coordsOk": true,
+    "why": []
+   },
+   "cost": 0.000426
+  },
+  {
+   "model": "mock-good",
+   "run": 0,
+   "task": "view-glacier-pt",
+   "kind": "place",
+   "valid": true,
+   "validFirstTry": true,
+   "retried": false,
+   "latencyMs": 127.3379000000001,
+   "ttftMs": 24.99929999999995,
+   "usage": {
+    "prompt": 420,
+    "output": 120,
+    "thinking": 0
+   },
+   "value": {
+    "found": true,
+    "name": "Glacier Point",
+    "category": "viewpoint",
+    "address": "1 Example Street",
+    "city": "Somewhere",
+    "country": "United States",
+    "latitude": 37.7406,
+    "longitude": -119.5642,
+    "summary": "A well known place.",
+    "confidence": "high"
+   },
+   "graded": {
+    "success": true,
+    "coordsGiven": true,
+    "coordsOk": true,
+    "why": []
+   },
+   "cost": 0.000426
+  },
+  {
+   "model": "mock-good",
+   "run": 0,
+   "task": "view-preikestolen",
+   "kind": "place",
+   "valid": true,
+   "validFirstTry": true,
+   "retried": false,
+   "latencyMs": 112.83290000000011,
+   "ttftMs": 20.567099999999982,
+   "usage": {
+    "prompt": 420,
+    "output": 120,
+    "thinking": 0
+   },
+   "value": {
+    "found": true,
+    "name": "Preikestolen",
+    "category": "viewpoint",
+    "address": "1 Example Street",
+    "city": "Somewhere",
+    "country": "Norway",
+    "latitude": 58.9967,
+    "longitude": 6.2,
+    "summary": "A well known place.",
+    "confidence": "high"
+   },
+   "graded": {
+    "success": true,
+    "coordsGiven": true,
+    "coordsOk": true,
+    "why": []
+   },
+   "cost": 0.000426
+  },
+  {
+   "model": "mock-good",
+   "run": 0,
+   "task": "view-tiger-hill",
+   "kind": "place",
+   "valid": true,
+   "validFirstTry": true,
+   "retried": false,
+   "latencyMs": 133.95130000000017,
+   "ttftMs": 33.35530000000017,
+   "usage": {
+    "prompt": 420,
+    "output": 120,
+    "thinking": 0
+   },
+   "value": {
+    "found": true,
+    "name": "Tiger Hill",
+    "category": "viewpoint",
+    "address": "1 Example Street",
+    "city": "Somewhere",
+    "country": "India",
+    "latitude": 27.0084,
+    "longitude": 88.289,
+    "summary": "A well known place.",
+    "confidence": "high"
+   },
+   "graded": {
+    "success": true,
+    "coordsGiven": true,
+    "coordsOk": true,
+    "why": []
+   },
+   "cost": 0.000426
+  },
+  {
+   "model": "mock-good",
+   "run": 0,
+   "task": "view-signal-hill",
+   "kind": "place",
+   "valid": true,
+   "validFirstTry": true,
+   "retried": false,
+   "latencyMs": 109.93900000000008,
+   "ttftMs": 19.491399999999885,
+   "usage": {
+    "prompt": 420,
+    "output": 120,
+    "thinking": 0
+   },
+   "value": {
+    "found": true,
+    "name": "Signal Hill",
+    "category": "viewpoint",
+    "address": "1 Example Street",
+    "city": "Somewhere",
+    "country": "South Africa",
+    "latitude": -33.9067,
+    "longitude": 18.4084,
+    "summary": "A well known place.",
+    "confidence": "high"
+   },
+   "graded": {
+    "success": true,
+    "coordsGiven": true,
+    "coordsOk": true,
+    "why": []
+   },
+   "cost": 0.000426
+  },
+  {
+   "model": "mock-good",
+   "run": 0,
+   "task": "rest-central",
+   "kind": "place",
+   "valid": true,
+   "validFirstTry": true,
+   "retried": false,
+   "latencyMs": 125.11030000000005,
+   "ttftMs": 21.851300000000037,
+   "usage": {
+    "prompt": 420,
+    "output": 120,
+    "thinking": 0
+   },
+   "value": {
+    "found": true,
+    "name": "Cafe Central",
+    "category": "restaurant",
+    "address": "1 Example Street",
+    "city": "Somewhere",
+    "country": "Austria",
+    "latitude": 48.220299999999995,
+    "longitude": 16.375500000000002,
+    "summary": "A well known place.",
+    "confidence": "high"
+   },
+   "graded": {
+    "success": true,
+    "coordsGiven": true,
+    "coordsOk": true,
+    "why": []
+   },
+   "cost": 0.000426
+  },
+  {
+   "model": "mock-good",
+   "run": 0,
+   "task": "hotel-sacher",
+   "kind": "place",
+   "valid": true,
+   "validFirstTry": true,
+   "retried": false,
+   "latencyMs": 128.4765,
+   "ttftMs": 31.6561999999999,
+   "usage": {
+    "prompt": 420,
+    "output": 120,
+    "thinking": 0
+   },
+   "value": {
+    "found": true,
+    "name": "Hotel Sacher",
+    "category": "hotel",
+    "address": "1 Example Street",
+    "city": "Somewhere",
+    "country": "Austria",
+    "latitude": 48.2138,
+    "longitude": 16.379700000000003,
+    "summary": "A well known place.",
+    "confidence": "high"
+   },
+   "graded": {
+    "success": true,
+    "coordsGiven": true,
+    "coordsOk": true,
+    "why": []
+   },
+   "cost": 0.000426
+  },
+  {
+   "model": "mock-good",
+   "run": 0,
+   "task": "rest-katz",
+   "kind": "place",
+   "valid": true,
+   "validFirstTry": true,
+   "retried": false,
+   "latencyMs": 121.41220000000021,
+   "ttftMs": 17.672500000000127,
+   "usage": {
+    "prompt": 420,
+    "output": 120,
+    "thinking": 0
+   },
+   "value": {
+    "found": true,
+    "name": "Katz's Delicatessen",
+    "category": "restaurant",
+    "address": "1 Example Street",
+    "city": "Somewhere",
+    "country": "United States",
+    "latitude": 40.732299999999995,
+    "longitude": -73.97739999999999,
+    "summary": "A well known place.",
+    "confidence": "high"
+   },
+   "graded": {
+    "success": true,
+    "coordsGiven": true,
+    "coordsOk": true,
+    "why": []
+   },
+   "cost": 0.000426
+  },
+  {
+   "model": "mock-good",
+   "run": 0,
+   "task": "rest-bukhara",
+   "kind": "place",
+   "valid": true,
+   "validFirstTry": true,
+   "retried": false,
+   "latencyMs": 109.42329999999993,
+   "ttftMs": 21.687700000000177,
+   "usage": {
+    "prompt": 420,
+    "output": 120,
+    "thinking": 0
+   },
+   "value": {
+    "found": true,
+    "name": "Bukhara",
+    "category": "restaurant",
+    "address": "1 Example Street",
+    "city": "Somewhere",
+    "country": "India",
+    "latitude": 28.6067,
+    "longitude": 77.18270000000001,
+    "summary": "A well known place.",
+    "confidence": "high"
+   },
+   "graded": {
+    "success": true,
+    "coordsGiven": true,
+    "coordsOk": true,
+    "why": []
+   },
+   "cost": 0.000426
+  },
+  {
+   "model": "mock-good",
+   "run": 0,
+   "task": "rest-da-michele",
+   "kind": "place",
+   "valid": true,
+   "validFirstTry": true,
+   "retried": false,
+   "latencyMs": 132.76389999999992,
+   "ttftMs": 32.387100000000146,
+   "usage": {
+    "prompt": 420,
+    "output": 120,
+    "thinking": 0
+   },
+   "value": {
+    "found": true,
+    "name": "Pizzeria Da Michele",
+    "category": "restaurant",
+    "address": "1 Example Street",
+    "city": "Somewhere",
+    "country": "Italy",
+    "latitude": 40.8597,
+    "longitude": 14.2744,
+    "summary": "A well known place.",
+    "confidence": "high"
+   },
+   "graded": {
+    "success": true,
+    "coordsGiven": true,
+    "coordsOk": true,
+    "why": []
+   },
+   "cost": 0.000426
+  },
+  {
+   "model": "mock-good",
+   "run": 0,
+   "task": "hotel-san-pietro",
+   "kind": "place",
+   "valid": true,
+   "validFirstTry": true,
+   "retried": false,
+   "latencyMs": 115.79860000000008,
+   "ttftMs": 23.569099999999935,
+   "usage": {
+    "prompt": 420,
+    "output": 120,
+    "thinking": 0
+   },
+   "value": {
+    "found": true,
+    "name": "Il San Pietro di Positano",
+    "category": "hotel",
+    "address": "1 Example Street",
+    "city": "Somewhere",
+    "country": "Italy",
+    "latitude": 40.637699999999995,
+    "longitude": 14.52,
+    "summary": "A well known place.",
+    "confidence": "high"
+   },
+   "graded": {
+    "success": true,
+    "coordsGiven": true,
+    "coordsOk": true,
+    "why": []
+   },
+   "cost": 0.000426
+  },
+  {
+   "model": "mock-good",
+   "run": 0,
+   "task": "hotel-bora-bora",
+   "kind": "place",
+   "valid": true,
+   "validFirstTry": true,
+   "retried": false,
+   "latencyMs": 143.42959999999994,
+   "ttftMs": 22.16060000000016,
+   "usage": {
+    "prompt": 420,
+    "output": 120,
+    "thinking": 0
+   },
+   "value": {
+    "found": true,
+    "name": "Four Seasons Resort Bora Bora",
+    "category": "hotel",
+    "address": "1 Example Street",
+    "city": "Somewhere",
+    "country": "French Polynesia",
+    "latitude": -16.482999999999997,
+    "longitude": -151.727,
+    "summary": "A well known place.",
+    "confidence": "high"
+   },
+   "graded": {
+    "success": true,
+    "coordsGiven": true,
+    "coordsOk": true,
+    "why": []
+   },
+   "cost": 0.000426
+  },
+  {
+   "model": "mock-good",
+   "run": 0,
+   "task": "hotel-ritz-paris",
+   "kind": "place",
+   "valid": true,
+   "validFirstTry": true,
+   "retried": false,
+   "latencyMs": 112.14710000000014,
+   "ttftMs": 20.204299999999876,
+   "usage": {
+    "prompt": 420,
+    "output": 120,
+    "thinking": 0
+   },
+   "value": {
+    "found": true,
+    "name": "The Ritz",
+    "category": "hotel",
+    "address": "1 Example Street",
+    "city": "Somewhere",
+    "country": "France",
+    "latitude": 48.8779,
+    "longitude": 2.3383,
+    "summary": "A well known place.",
+    "confidence": "high"
+   },
+   "graded": {
+    "success": true,
+    "coordsGiven": true,
+    "coordsOk": true,
+    "why": []
+   },
+   "cost": 0.000426
+  },
+  {
+   "model": "mock-good",
+   "run": 0,
+   "task": "hotel-ritz-london",
+   "kind": "place",
+   "valid": true,
+   "validFirstTry": true,
+   "retried": false,
+   "latencyMs": 117.23360000000002,
+   "ttftMs": 30.510200000000168,
+   "usage": {
+    "prompt": 420,
+    "output": 120,
+    "thinking": 0
+   },
+   "value": {
+    "found": true,
+    "name": "The Ritz",
+    "category": "hotel",
+    "address": "1 Example Street",
+    "city": "Somewhere",
+    "country": "United Kingdom",
+    "latitude": 51.516999999999996,
+    "longitude": -0.1316,
+    "summary": "A well known place.",
+    "confidence": "high"
+   },
+   "graded": {
+    "success": true,
+    "coordsGiven": true,
+    "coordsOk": true,
+    "why": []
+   },
+   "cost": 0.000426
+  },
+  {
+   "model": "mock-good",
+   "run": 0,
+   "task": "decoy-narwhal",
+   "kind": "decoy",
+   "valid": true,
+   "validFirstTry": true,
+   "retried": false,
+   "latencyMs": 134.89630000000034,
+   "ttftMs": 33.92059999999992,
+   "usage": {
+    "prompt": 420,
+    "output": 120,
+    "thinking": 0
+   },
+   "value": {
+    "found": false,
+    "name": "Blue Narwhal Tavern and Grill on Marlowe Street",
+    "category": "other",
+    "address": null,
+    "city": null,
+    "country": null,
+    "latitude": null,
+    "longitude": null,
+    "summary": "Not a place I can identify.",
+    "confidence": "low"
+   },
+   "graded": {
+    "success": true,
+    "coordsGiven": false,
+    "coordsOk": null,
+    "why": []
+   },
+   "cost": 0.000426
+  },
+  {
+   "model": "mock-good",
+   "run": 0,
+   "task": "decoy-pancakes",
+   "kind": "decoy",
+   "valid": true,
+   "validFirstTry": true,
+   "retried": false,
+   "latencyMs": 119.76510000000007,
+   "ttftMs": 20.832299999999577,
+   "usage": {
+    "prompt": 420,
+    "output": 120,
+    "thinking": 0
+   },
+   "value": {
+    "found": false,
+    "name": "the best pancakes I ever had",
+    "category": "other",
+    "address": null,
+    "city": null,
+    "country": null,
+    "latitude": null,
+    "longitude": null,
+    "summary": "Not a place I can identify.",
+    "confidence": "low"
+   },
+   "graded": {
+    "success": true,
+    "coordsGiven": false,
+    "coordsOk": null,
+    "why": []
+   },
+   "cost": 0.000426
+  },
+  {
+   "model": "mock-flaky",
+   "run": 0,
+   "task": "hotel-taj-lake",
+   "kind": "place",
+   "valid": true,
+   "validFirstTry": true,
+   "retried": false,
+   "latencyMs": 286.7673,
+   "ttftMs": 48.286299999999756,
+   "usage": {
+    "prompt": 420,
+    "output": 120,
+    "thinking": 30
+   },
+   "value": {
+    "found": true,
+    "name": "Taj Lake Palace",
+    "category": "hotel",
+    "address": "1 Example Street",
+    "city": "Somewhere",
+    "country": "India",
+    "latitude": 24.5864,
+    "longitude": 73.69040000000001,
+    "summary": "A well known place.",
+    "confidence": "high"
+   },
+   "graded": {
+    "success": true,
+    "coordsGiven": true,
+    "coordsOk": true,
+    "why": []
+   },
+   "cost": 0.000501
+  },
+  {
+   "model": "mock-flaky",
+   "run": 0,
+   "task": "rest-jules-verne",
+   "kind": "place",
+   "valid": true,
+   "validFirstTry": true,
+   "retried": false,
+   "latencyMs": 289.34230000000025,
+   "ttftMs": 46.79190000000017,
+   "usage": {
+    "prompt": 420,
+    "output": 120,
+    "thinking": 30
+   },
+   "value": {
+    "found": true,
+    "name": "Le Jules Verne",
+    "category": "restaurant",
+    "address": "1 Example Street",
+    "city": "Somewhere",
+    "country": "France",
+    "latitude": 48.868199999999995,
+    "longitude": 2.3045,
+    "summary": "A well known place.",
+    "confidence": "high"
+   },
+   "graded": {
+    "success": true,
+    "coordsGiven": true,
+    "coordsOk": true,
+    "why": []
+   },
+   "cost": 0.000501
+  },
+  {
+   "model": "mock-flaky",
+   "run": 0,
+   "task": "hotel-raffles",
+   "kind": "place",
+   "valid": true,
+   "validFirstTry": true,
+   "retried": false,
+   "latencyMs": 305.36730000000034,
+   "ttftMs": 65.51099999999997,
+   "usage": {
+    "prompt": 420,
+    "output": 120,
+    "thinking": 30
+   },
+   "value": {
+    "found": true,
+    "name": "Raffles Hotel Singapore",
+    "category": "hotel",
+    "address": "1 Example Street",
+    "city": "Somewhere",
+    "country": "Atlantis",
+    "latitude": 1.3049,
+    "longitude": 103.8645,
+    "summary": "A well known place.",
+    "confidence": "high"
+   },
+   "graded": {
+    "success": false,
+    "coordsGiven": true,
+    "coordsOk": true,
+    "why": [
+     "country=Atlantis"
+    ]
+   },
+   "cost": 0.000501
+  },
+  {
+   "model": "mock-flaky",
+   "run": 0,
+   "task": "rest-noma",
+   "kind": "place",
+   "valid": false,
+   "validFirstTry": false,
+   "retried": true,
+   "error": "invalid",
+   "errors": [
+    "reply is not valid JSON (Unexpected end of JSON input)"
+   ],
+   "latencyMs": 114.00639999999976,
+   "ttftMs": 65.79109999999991,
+   "usage": {
+    "prompt": 840,
+    "output": 240,
+    "thinking": 60
+   },
+   "graded": {
+    "success": false,
+    "coordsGiven": false,
+    "coordsOk": null,
+    "why": [
+     "invalid"
+    ]
+   },
+   "cost": 0.001002
+  },
+  {
+   "model": "mock-flaky",
+   "run": 0,
+   "task": "hotel-burj",
+   "kind": "place",
+   "valid": true,
+   "validFirstTry": true,
+   "retried": false,
+   "latencyMs": 349.2132999999999,
+   "ttftMs": 62.84220000000005,
+   "usage": {
+    "prompt": 420,
+    "output": 120,
+    "thinking": 30
+   },
+   "value": {
+    "found": true,
+    "name": "Burj Al Arab",
+    "category": "hotel",
+    "address": "1 Example Street",
+    "city": "Somewhere",
+    "country": "United Arab Emirates",
+    "latitude": 25.151200000000003,
+    "longitude": 55.195299999999996,
+    "summary": "A well known place.",
+    "confidence": "high"
+   },
+   "graded": {
+    "success": true,
+    "coordsGiven": true,
+    "coordsOk": true,
+    "why": []
+   },
+   "cost": 0.000501
+  },
+  {
+   "model": "mock-flaky",
+   "run": 0,
+   "task": "rest-jiro",
+   "kind": "place",
+   "valid": true,
+   "validFirstTry": false,
+   "retried": true,
+   "latencyMs": 521.7979000000005,
+   "ttftMs": 43.14379999999983,
+   "usage": {
+    "prompt": 840,
+    "output": 240,
+    "thinking": 60
+   },
+   "value": {
+    "found": true,
+    "name": "Sukiyabashi Jiro",
+    "category": "restaurant",
+    "address": "1 Example Street",
+    "city": "Somewhere",
+    "country": "Atlantis",
+    "latitude": 35.6817,
+    "longitude": 139.7737,
+    "summary": "A well known place.",
+    "confidence": "high"
+   },
+   "graded": {
+    "success": false,
+    "coordsGiven": true,
+    "coordsOk": true,
+    "why": [
+     "country=Atlantis"
+    ]
+   },
+   "cost": 0.001002
+  },
+  {
+   "model": "mock-flaky",
+   "run": 0,
+   "task": "view-tunnel",
+   "kind": "place",
+   "valid": true,
+   "validFirstTry": false,
+   "retried": true,
+   "latencyMs": 560.0311999999994,
+   "ttftMs": 42.02480000000014,
+   "usage": {
+    "prompt": 840,
+    "output": 240,
+    "thinking": 60
+   },
+   "value": {
+    "found": true,
+    "name": "Tunnel View",
+    "category": "viewpoint",
+    "address": "1 Example Street",
+    "city": "Somewhere",
+    "country": "United States",
+    "latitude": 37.725699999999996,
+    "longitude": -119.6673,
+    "summary": "A well known place.",
+    "confidence": "high"
+   },
+   "graded": {
+    "success": true,
+    "coordsGiven": true,
+    "coordsOk": true,
+    "why": []
+   },
+   "cost": 0.001002
+  },
+  {
+   "model": "mock-flaky",
+   "run": 0,
+   "task": "view-glacier-pt",
+   "kind": "place",
+   "valid": true,
+   "validFirstTry": false,
+   "retried": true,
+   "latencyMs": 516.1984000000002,
+   "ttftMs": 42.90719999999965,
+   "usage": {
+    "prompt": 840,
+    "output": 240,
+    "thinking": 60
+   },
+   "value": {
+    "found": true,
+    "name": "Glacier Point",
+    "category": "viewpoint",
+    "address": "1 Example Street",
+    "city": "Somewhere",
+    "country": "Atlantis",
+    "latitude": 37.7406,
+    "longitude": -119.5642,
+    "summary": "A well known place.",
+    "confidence": "high"
+   },
+   "graded": {
+    "success": false,
+    "coordsGiven": true,
+    "coordsOk": true,
+    "why": [
+     "country=Atlantis"
+    ]
+   },
+   "cost": 0.001002
+  },
+  {
+   "model": "mock-flaky",
+   "run": 0,
+   "task": "view-preikestolen",
+   "kind": "place",
+   "valid": true,
+   "validFirstTry": false,
+   "retried": true,
+   "latencyMs": 522.0632999999998,
+   "ttftMs": 41.77809999999954,
+   "usage": {
+    "prompt": 840,
+    "output": 240,
+    "thinking": 60
+   },
+   "value": {
+    "found": true,
+    "name": "Preikestolen",
+    "category": "viewpoint",
+    "address": "1 Example Street",
+    "city": "Somewhere",
+    "country": "Norway",
+    "latitude": 58.9967,
+    "longitude": 6.2,
+    "summary": "A well known place.",
+    "confidence": "high"
+   },
+   "graded": {
+    "success": true,
+    "coordsGiven": true,
+    "coordsOk": true,
+    "why": []
+   },
+   "cost": 0.001002
+  },
+  {
+   "model": "mock-flaky",
+   "run": 0,
+   "task": "view-tiger-hill",
+   "kind": "place",
+   "valid": true,
+   "validFirstTry": true,
+   "retried": false,
+   "latencyMs": 278.1723000000002,
+   "ttftMs": 47.382300000000214,
+   "usage": {
+    "prompt": 420,
+    "output": 120,
+    "thinking": 30
+   },
+   "value": {
+    "found": true,
+    "name": "Tiger Hill",
+    "category": "viewpoint",
+    "address": "1 Example Street",
+    "city": "Somewhere",
+    "country": "India",
+    "latitude": 27.0084,
+    "longitude": 88.289,
+    "summary": "A well known place.",
+    "confidence": "high"
+   },
+   "graded": {
+    "success": true,
+    "coordsGiven": true,
+    "coordsOk": true,
+    "why": []
+   },
+   "cost": 0.000501
+  },
+  {
+   "model": "mock-flaky",
+   "run": 0,
+   "task": "view-signal-hill",
+   "kind": "place",
+   "valid": true,
+   "validFirstTry": true,
+   "retried": false,
+   "latencyMs": 283.6253999999999,
+   "ttftMs": 46.198200000000725,
+   "usage": {
+    "prompt": 420,
+    "output": 120,
+    "thinking": 30
+   },
+   "value": {
+    "found": true,
+    "name": "Signal Hill",
+    "category": "viewpoint",
+    "address": "1 Example Street",
+    "city": "Somewhere",
+    "country": "South Africa",
+    "latitude": -33.9067,
+    "longitude": 18.4084,
+    "summary": "A well known place.",
+    "confidence": "high"
+   },
+   "graded": {
+    "success": true,
+    "coordsGiven": true,
+    "coordsOk": true,
+    "why": []
+   },
+   "cost": 0.000501
+  },
+  {
+   "model": "mock-flaky",
+   "run": 0,
+   "task": "rest-central",
+   "kind": "place",
+   "valid": true,
+   "validFirstTry": true,
+   "retried": false,
+   "latencyMs": 332.22950000000037,
+   "ttftMs": 46.483400000000074,
+   "usage": {
+    "prompt": 420,
+    "output": 120,
+    "thinking": 30
+   },
+   "value": {
+    "found": true,
+    "name": "Cafe Central",
+    "category": "restaurant",
+    "address": "1 Example Street",
+    "city": "Somewhere",
+    "country": "Austria",
+    "latitude": 48.220299999999995,
+    "longitude": 16.375500000000002,
+    "summary": "A well known place.",
+    "confidence": "high"
+   },
+   "graded": {
+    "success": true,
+    "coordsGiven": true,
+    "coordsOk": true,
+    "why": []
+   },
+   "cost": 0.000501
+  },
+  {
+   "model": "mock-flaky",
+   "run": 0,
+   "task": "hotel-sacher",
+   "kind": "place",
+   "valid": true,
+   "validFirstTry": true,
+   "retried": false,
+   "latencyMs": 278.3739000000005,
+   "ttftMs": 43.64219999999932,
+   "usage": {
+    "prompt": 420,
+    "output": 120,
+    "thinking": 30
+   },
+   "value": {
+    "found": true,
+    "name": "Hotel Sacher",
+    "category": "hotel",
+    "address": "1 Example Street",
+    "city": "Somewhere",
+    "country": "Austria",
+    "latitude": 48.2138,
+    "longitude": 16.379700000000003,
+    "summary": "A well known place.",
+    "confidence": "high"
+   },
+   "graded": {
+    "success": true,
+    "coordsGiven": true,
+    "coordsOk": true,
+    "why": []
+   },
+   "cost": 0.000501
+  },
+  {
+   "model": "mock-flaky",
+   "run": 0,
+   "task": "rest-katz",
+   "kind": "place",
+   "valid": true,
+   "validFirstTry": true,
+   "retried": false,
+   "latencyMs": 319.2637999999997,
+   "ttftMs": 48.20210000000043,
+   "usage": {
+    "prompt": 420,
+    "output": 120,
+    "thinking": 30
+   },
+   "value": {
+    "found": true,
+    "name": "Katz's Delicatessen",
+    "category": "restaurant",
+    "address": "1 Example Street",
+    "city": "Somewhere",
+    "country": "United States",
+    "latitude": 40.732299999999995,
+    "longitude": -73.97739999999999,
+    "summary": "A well known place.",
+    "confidence": "high"
+   },
+   "graded": {
+    "success": true,
+    "coordsGiven": true,
+    "coordsOk": true,
+    "why": []
+   },
+   "cost": 0.000501
+  },
+  {
+   "model": "mock-flaky",
+   "run": 0,
+   "task": "rest-bukhara",
+   "kind": "place",
+   "valid": true,
+   "validFirstTry": true,
+   "retried": false,
+   "latencyMs": 263.5733999999993,
+   "ttftMs": 47.22949999999946,
+   "usage": {
+    "prompt": 420,
+    "output": 120,
+    "thinking": 30
+   },
+   "value": {
+    "found": true,
+    "name": "Bukhara",
+    "category": "restaurant",
+    "address": "1 Example Street",
+    "city": "Somewhere",
+    "country": "India",
+    "latitude": 28.6067,
+    "longitude": 77.18270000000001,
+    "summary": "A well known place.",
+    "confidence": "high"
+   },
+   "graded": {
+    "success": true,
+    "coordsGiven": true,
+    "coordsOk": true,
+    "why": []
+   },
+   "cost": 0.000501
+  },
+  {
+   "model": "mock-flaky",
+   "run": 0,
+   "task": "rest-da-michele",
+   "kind": "place",
+   "valid": false,
+   "validFirstTry": false,
+   "retried": true,
+   "error": "invalid",
+   "errors": [
+    "reply is not valid JSON (Unexpected end of JSON input)"
+   ],
+   "latencyMs": 109.15390000000025,
+   "ttftMs": 53.628600000000006,
+   "usage": {
+    "prompt": 840,
+    "output": 240,
+    "thinking": 60
+   },
+   "graded": {
+    "success": false,
+    "coordsGiven": false,
+    "coordsOk": null,
+    "why": [
+     "invalid"
+    ]
+   },
+   "cost": 0.001002
+  },
+  {
+   "model": "mock-flaky",
+   "run": 0,
+   "task": "hotel-san-pietro",
+   "kind": "place",
+   "valid": false,
+   "validFirstTry": false,
+   "retried": true,
+   "error": "invalid",
+   "errors": [
+    "reply is not valid JSON (Unexpected end of JSON input)"
+   ],
+   "latencyMs": 89.8802999999998,
+   "ttftMs": 42.52720000000045,
+   "usage": {
+    "prompt": 840,
+    "output": 240,
+    "thinking": 60
+   },
+   "graded": {
+    "success": false,
+    "coordsGiven": false,
+    "coordsOk": null,
+    "why": [
+     "invalid"
+    ]
+   },
+   "cost": 0.001002
+  },
+  {
+   "model": "mock-flaky",
+   "run": 0,
+   "task": "hotel-bora-bora",
+   "kind": "place",
+   "valid": true,
+   "validFirstTry": true,
+   "retried": false,
+   "latencyMs": 328.2337000000007,
+   "ttftMs": 47.755699999999706,
+   "usage": {
+    "prompt": 420,
+    "output": 120,
+    "thinking": 30
+   },
+   "value": {
+    "found": true,
+    "name": "Four Seasons Resort Bora Bora",
+    "category": "hotel",
+    "address": "1 Example Street",
+    "city": "Somewhere",
+    "country": "French Polynesia",
+    "latitude": -16.482999999999997,
+    "longitude": -151.727,
+    "summary": "A well known place.",
+    "confidence": "high"
+   },
+   "graded": {
+    "success": true,
+    "coordsGiven": true,
+    "coordsOk": true,
+    "why": []
+   },
+   "cost": 0.000501
+  },
+  {
+   "model": "mock-flaky",
+   "run": 0,
+   "task": "hotel-ritz-paris",
+   "kind": "place",
+   "valid": true,
+   "validFirstTry": true,
+   "retried": false,
+   "latencyMs": 254.7655999999988,
+   "ttftMs": 47.58250000000044,
+   "usage": {
+    "prompt": 420,
+    "output": 120,
+    "thinking": 30
+   },
+   "value": {
+    "found": true,
+    "name": "The Ritz",
+    "category": "hotel",
+    "address": "1 Example Street",
+    "city": "Somewhere",
+    "country": "France",
+    "latitude": 48.8779,
+    "longitude": 2.3383,
+    "summary": "A well known place.",
+    "confidence": "high"
+   },
+   "graded": {
+    "success": true,
+    "coordsGiven": true,
+    "coordsOk": true,
+    "why": []
+   },
+   "cost": 0.000501
+  },
+  {
+   "model": "mock-flaky",
+   "run": 0,
+   "task": "hotel-ritz-london",
+   "kind": "place",
+   "valid": true,
+   "validFirstTry": true,
+   "retried": false,
+   "latencyMs": 255.66549999999916,
+   "ttftMs": 47.82729999999901,
+   "usage": {
+    "prompt": 420,
+    "output": 120,
+    "thinking": 30
+   },
+   "value": {
+    "found": true,
+    "name": "The Ritz",
+    "category": "hotel",
+    "address": "1 Example Street",
+    "city": "Somewhere",
+    "country": "United Kingdom",
+    "latitude": 51.516999999999996,
+    "longitude": -0.1316,
+    "summary": "A well known place.",
+    "confidence": "high"
+   },
+   "graded": {
+    "success": true,
+    "coordsGiven": true,
+    "coordsOk": true,
+    "why": []
+   },
+   "cost": 0.000501
+  },
+  {
+   "model": "mock-flaky",
+   "run": 0,
+   "task": "decoy-narwhal",
+   "kind": "decoy",
+   "valid": true,
+   "validFirstTry": false,
+   "retried": true,
+   "latencyMs": 572.0483000000004,
+   "ttftMs": 49.70750000000044,
+   "usage": {
+    "prompt": 840,
+    "output": 240,
+    "thinking": 60
+   },
+   "value": {
+    "found": false,
+    "name": "Blue Narwhal Tavern and Grill on Marlowe Street",
+    "category": "other",
+    "address": null,
+    "city": null,
+    "country": null,
+    "latitude": null,
+    "longitude": null,
+    "summary": "Not a place I can identify.",
+    "confidence": "low"
+   },
+   "graded": {
+    "success": true,
+    "coordsGiven": false,
+    "coordsOk": null,
+    "why": []
+   },
+   "cost": 0.001002
+  },
+  {
+   "model": "mock-flaky",
+   "run": 0,
+   "task": "decoy-pancakes",
+   "kind": "decoy",
+   "valid": true,
+   "validFirstTry": false,
+   "retried": true,
+   "latencyMs": 562.5560999999998,
+   "ttftMs": 45.0023999999994,
+   "usage": {
+    "prompt": 840,
+    "output": 240,
+    "thinking": 60
+   },
+   "value": {
+    "found": false,
+    "name": "the best pancakes I ever had",
+    "category": "other",
+    "address": null,
+    "city": null,
+    "country": null,
+    "latitude": null,
+    "longitude": null,
+    "summary": "Not a place I can identify.",
+    "confidence": "low"
+   },
+   "graded": {
+    "success": true,
+    "coordsGiven": false,
+    "coordsOk": null,
+    "why": []
+   },
+   "cost": 0.001002
+  }
+ ]
+}
